@@ -95,3 +95,5 @@ class SomeClass extends Object
 }
 
 ```
+
+**NOTE**: There is a [**bug**](https://github.com/nelson6e65/php_nml/issues/9) when `toString` method is used on classes with 'customized' prefixes. Use solution :one: instead.
