@@ -78,8 +78,8 @@ class SomeClass extends Object
     {
         parent::__construct();
         unset($this->Name);
-        PropertiesHandler::getterPrefix = 'get_';
-        // PropertiesHandler::setterPrefix = 'set_';
+        static::getterPrefix = 'get_';
+        // static::setterPrefix = 'set_';
 
         $this->_name = $name;
     }
