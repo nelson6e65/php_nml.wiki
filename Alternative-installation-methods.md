@@ -36,7 +36,7 @@ Finally, install dependencies manually (see below).
 - Download the latest [release](https://github.com/nelson6e65/php_nml/releases).
 - Unzip that download.
 - Rename the resulting folder to `php_nml`.
-- Then move this folder into your `vendor/nelson6e65` directory (create parent folders as needed).
+- Then move this folder into your `vendor/nelson6e65` directory.
 - Install dependencies manually (see below).
 
 
