@@ -10,29 +10,34 @@ This instructions assumes that your current directory is your *project root dire
 cd /var/www/html/my-awesome-php-project
 ```
 
+Also, if not already created, create your `vendor` directory:
+
+```bash
+mkdir vendor
+```
+
 **Note**: You may need to install [Git](http://git-scm.com) in order to run some commands in the next steps.
 
 ### Installing
 
 #### Via git submodule
 
-    git submodule add https://github.com/nelson6e65/php_nml.git vendor/nelson6e65/php_nml
-    git submodule init
-    git submodule update
+```bash
+git submodule add https://github.com/nelson6e65/php_nml.git vendor/nelson6e65/php_nml
+git submodule init
+git submodule update
+```
 
-**Note**: You can use ssh (`git@github.com:nelson6e65/php_nml.git`) instead of https.
+Finally, install dependencies manually (see below).
 
-> Remember install dependencies manually.
-
-Read more about Git submodules [here](http://git-scm.com/book/en/v2/Git-Tools-Submodules).
+> Read more about Git submodules [here](http://git-scm.com/book/en/v2/Git-Tools-Submodules).
 
 #### Manually
 - Download the latest [release](https://github.com/nelson6e65/php_nml/releases).
 - Unzip that download.
 - Rename the resulting folder to `php_nml`.
 - Then move this folder into your `vendor/nelson6e65` directory (create parent folders as needed).
-
-> Remember install dependencies manually.
+- Install dependencies manually (see below).
 
 
 ### Install dependencies
