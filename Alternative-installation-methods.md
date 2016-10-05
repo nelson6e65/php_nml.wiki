@@ -1,5 +1,5 @@
-## Non Composer installation
-**Is highly recommended to use [Composer](https://getcomposer.org) to install and update this PHP package by following the [install instructions in README file](https://github.com/nelson6e65/php_nml#installation).**
+## Alternatives to Composer installation
+> **Note:** Is highly recommended [to use _Composer_ to install and update this PHP package](https://github.com/nelson6e65/php_nml#installation) instead.
 
 If you don't want to use Composer (or you are not able to), you can follow this instructions to install this package into your `vendor` directory as `nelson6e65/php_nml`.
 
