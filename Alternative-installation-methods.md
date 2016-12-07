@@ -16,11 +16,12 @@ Also, if not already created, create your `vendor` directory:
 mkdir vendor
 ```
 
-**Note**: You may need to install [Git](http://git-scm.com) in order to run some commands in the next steps.
+
 
 ### Installing
 
 #### Via git submodule
+> **Note**: [Git](http://git-scm.com) is required.
 
 ```bash
 git submodule add https://github.com/nelson6e65/php_nml.git vendor/nelson6e65/php_nml
