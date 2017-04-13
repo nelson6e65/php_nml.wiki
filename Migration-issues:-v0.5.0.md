@@ -1,4 +1,4 @@
-##From v0.4.6 (and older)
+## From v0.4.6 (and older)
 
 ### Getting/setting properties 
 > This only applies to your custom classes extending `NelsonMartell\Object` class (or subclass).
